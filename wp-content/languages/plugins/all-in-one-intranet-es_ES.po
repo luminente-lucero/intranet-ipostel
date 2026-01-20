@@ -1,0 +1,109 @@
+# Translation of Plugins - All-In-One Intranet - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - All-In-One Intranet - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-08-20 15:00:59+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - All-In-One Intranet - Stable (latest release)\n"
+
+#. Description of the plugin
+#: basic_all_in_one_intranet.php
+msgid "Instantly turn WordPress into a private corporate intranet."
+msgstr "Convierte WordPress en una intranet corporativa privada de forma instantánea"
+
+#: core/core_all_in_one_intranet.php:783
+msgid "Unspecified error"
+msgstr "Error no especificado"
+
+#: core/core_all_in_one_intranet.php:709
+msgid "Days"
+msgstr "Días"
+
+#: core/core_all_in_one_intranet.php:708
+msgid "Hours"
+msgstr "Horas"
+
+#: core/core_all_in_one_intranet.php:707
+msgid "Minutes"
+msgstr "Minutos"
+
+#: core/core_all_in_one_intranet.php:678
+msgid "Auto logout inactive users after "
+msgstr "Cerrar la sesión de los usuarios inactivos después de"
+
+#: core/core_all_in_one_intranet.php:660
+msgid "Effective when users login via /wp-login.php directly. Otherwise, they will be taken to the page they were trying to access before being required to login."
+msgstr "Efectivo cuando los usuarios inician sesión via /wp-login.php directamente. De cualquier otro modo, serán llevados a la página a la que trataban de acceder."
+
+#: core/core_all_in_one_intranet.php:559
+msgid "Note that your media uploads (e.g. photos) will still be accessible to anyone who knows their direct URLs."
+msgstr "Ten en cuenta que los medios que hayas subido (ej. fotos) seguirán estando accesibles para cualquiera que conozca su URL."
+
+#: core/core_all_in_one_intranet.php:553
+msgid "Require logged-in users to be members of a sub-site to view it"
+msgstr "Requerir que los usuarios conectados sean miembros de un sub-sitio para verlo"
+
+#: core/core_all_in_one_intranet.php:545
+msgid "Force site to be entirely private"
+msgstr "Forzar al sitio para ser completamente privado"
+
+#: core/core_all_in_one_intranet.php:541
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. Plugin Name of the plugin
+#: basic_all_in_one_intranet.php core/core_all_in_one_intranet.php:469
+#: core/core_all_in_one_intranet.php:477 core/core_all_in_one_intranet.php:497
+msgid "All-In-One Intranet"
+msgstr "All-In-One Intranet"
+
+#: core/core_all_in_one_intranet.php:468 core/core_all_in_one_intranet.php:476
+msgid "All-In-One Intranet settings"
+msgstr "Ajustes de All-In-One Intranet"
+
+#: core/core_all_in_one_intranet.php:413
+msgid "Settings"
+msgstr "Ajustes"
+
+#: core/core_all_in_one_intranet.php:835
+msgid "Settings saved"
+msgstr "Ajustes guardados"
+
+#: core/core_all_in_one_intranet.php:776
+msgid "Auto logout time should be blank or a whole number"
+msgstr "El tiempo para el cierre de sesión automático debería estar en blanco o ser un número entero"
+
+#: core/core_all_in_one_intranet.php:689
+msgid "(leave blank to turn off auto-logout)"
+msgstr "(déjalo en blanco para desactivar el cierre de sesión automático)"
+
+#: core/core_all_in_one_intranet.php:650
+msgid "Login Redirect"
+msgstr "Redirección tras acceder"
+
+#: core/core_all_in_one_intranet.php:579 core/core_all_in_one_intranet.php:597
+msgid "Warning:"
+msgstr "Advertencia:"
+
+#: core/core_all_in_one_intranet.php:107
+msgid "You attempted to login to the site, but you do not have any permissions. If you believe you should have access, please contact your administrator."
+msgstr "Has intentado conectarte al sitio, pero no tienes permisos. Si crees que deberías tener acceso, por favor, contacta con el administrador."
+
+#: core/core_all_in_one_intranet.php:653
+msgid "Redirect after login to URL: "
+msgstr "Después de acceder redireccionar a la URL:"
+
+#. Author URI of the plugin
+#: basic_all_in_one_intranet.php
+msgid "https://wp-glogin.com/"
+msgstr "https://wp-glogin.com/"
+
+#. Plugin URI of the plugin
+#: basic_all_in_one_intranet.php
+msgid "https://wp-glogin.com/docs/all-in-one-intranet/"
+msgstr "https://wp-glogin.com/docs/all-in-one-intranet/"

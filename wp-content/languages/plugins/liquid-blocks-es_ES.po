@@ -1,0 +1,169 @@
+# Translation of Plugins - LIQUID BLOCKS &#8211; Slider, Carousel, Accordion - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - LIQUID BLOCKS &#8211; Slider, Carousel, Accordion - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-10-30 03:23:32+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - LIQUID BLOCKS &#8211; Slider, Carousel, Accordion - Stable (latest release)\n"
+
+#: liquid-blocks.php:707 trunk/liquid-blocks.php:707
+msgid "Featured Image"
+msgstr "Imagen destacada"
+
+#: liquid-blocks.php:456 trunk/liquid-blocks.php:456
+msgid "Edit"
+msgstr "Editar"
+
+#: liquid-blocks.php:453 trunk/liquid-blocks.php:453
+msgid "Block Pattern List"
+msgstr "Lista de patrones de bloque"
+
+#: liquid-blocks.php:450 liquid-blocks.php:451 liquid-blocks.php:452
+#: trunk/liquid-blocks.php:450 trunk/liquid-blocks.php:451
+#: trunk/liquid-blocks.php:452
+msgid "Block Pattern"
+msgstr "Patrones de bloques"
+
+#: liquid-blocks.php:446 liquid-blocks.php:705 liquid-blocks.php:706
+#: trunk/liquid-blocks.php:446 trunk/liquid-blocks.php:705
+#: trunk/liquid-blocks.php:706 lib/block.js:295 src/block.js:234
+#: trunk/lib/block.js:295 trunk/src/block.js:234
+msgid "Block Pattern Manager"
+msgstr "Gestión de patrones de bloques"
+
+#: liquid-blocks.php:185 trunk/liquid-blocks.php:185
+msgid "Close"
+msgstr "Cerrar"
+
+#: liquid-blocks.php:184 trunk/liquid-blocks.php:184
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: liquid-blocks.php:182 trunk/liquid-blocks.php:182
+msgid "Insert"
+msgstr "Insertar"
+
+#: liquid-blocks.php:181 trunk/liquid-blocks.php:181
+msgid "Copy"
+msgstr "Copiar"
+
+#: liquid-blocks.php:135 liquid-blocks.php:520 trunk/liquid-blocks.php:135
+#: trunk/liquid-blocks.php:520
+msgid "Untitled block"
+msgstr "Bloque sin título"
+
+#: liquid-blocks.php:128 trunk/liquid-blocks.php:128
+msgid "Block Patterns"
+msgstr "Patrones de bloques"
+
+#: liquid-blocks.php:715 trunk/liquid-blocks.php:715
+msgid "Enter any name, gallery category name, and number."
+msgstr "Introduce cualquier nombre, nombre de categoría de galería y número."
+
+#: liquid-blocks.php:715 trunk/liquid-blocks.php:715
+msgid "Sidebar shortcut button settings."
+msgstr "Ajustes del botón de atajo de la barra lateral."
+
+#: liquid-blocks.php:708 trunk/liquid-blocks.php:708
+msgid "Enable default block pattern"
+msgstr "Activar el patrón por defecto del bloque"
+
+#: liquid-blocks.php:491 trunk/liquid-blocks.php:491
+msgid "Press the Enter key."
+msgstr "Presiona la tecla «Intro»."
+
+#: liquid-blocks.php:482 liquid-blocks.php:489 trunk/liquid-blocks.php:482
+#: trunk/liquid-blocks.php:489
+msgid "Block Pattern Category"
+msgstr "Categoría del patrón del bloque"
+
+#: liquid-blocks.php:454 liquid-blocks.php:455 liquid-blocks.php:490
+#: trunk/liquid-blocks.php:454 trunk/liquid-blocks.php:455
+#: trunk/liquid-blocks.php:490
+msgid "Add New"
+msgstr "Añadir nuevo"
+
+#: liquid-blocks.php:183 trunk/liquid-blocks.php:183
+msgid "Select"
+msgstr "Seleccionar"
+
+#: liquid-blocks.php:714 trunk/liquid-blocks.php:714 lib/block.js:100
+#: src/block.js:77 trunk/lib/block.js:100 trunk/src/block.js:77
+msgid "Shortcuts"
+msgstr "Atajos"
+
+#: liquid-blocks.php:659 trunk/liquid-blocks.php:659
+msgid "illegal data"
+msgstr "datos ilegales"
+
+#: liquid-blocks.php:175 trunk/liquid-blocks.php:175
+msgid "Recommended Plugins"
+msgstr "Plugins recomendados"
+
+#: liquid-blocks.php:169 trunk/liquid-blocks.php:169
+msgid "Price list"
+msgstr "Lista de precios"
+
+#: liquid-blocks.php:167 trunk/liquid-blocks.php:167 lib/block.js:72
+#: src/block.js:57 trunk/lib/block.js:72 trunk/src/block.js:57
+msgid "Layouts"
+msgstr "Diseños"
+
+#: liquid-blocks.php:165 liquid-blocks.php:217 trunk/liquid-blocks.php:165
+#: trunk/liquid-blocks.php:217
+msgid "Headlines"
+msgstr "Titulares"
+
+#: liquid-blocks.php:74 liquid-blocks.php:697 trunk/liquid-blocks.php:74
+#: trunk/liquid-blocks.php:697 lib/block.js:225 src/block.js:174
+#: trunk/lib/block.js:225 trunk/src/block.js:174
+msgid "Settings"
+msgstr "Ajustes"
+
+#. Author URI of the plugin
+#: liquid-blocks.php
+msgid "https://lqd.jp/wp/"
+msgstr "https://lqd.jp/wp/"
+
+#. Author of the plugin
+#: liquid-blocks.php
+msgid "LIQUID DESIGN Ltd."
+msgstr "LIQUID DESIGN Ltd."
+
+#. Description of the plugin
+#: liquid-blocks.php
+msgid "A magic tool to master WordPress blocks."
+msgstr "Herramienta mágica para dominar los bloques de WordPress."
+
+#. Plugin URI of the plugin
+#: liquid-blocks.php
+msgid "https://lqd.jp/wp/plugin.html"
+msgstr "https://lqd.jp/wp/plugin.html"
+
+#. Plugin Name of the plugin
+#: liquid-blocks.php lib/block.js:87 lib/block.js:95 src/block.js:68
+#: src/block.js:74 trunk/lib/block.js:87 trunk/lib/block.js:95
+#: trunk/src/block.js:68 trunk/src/block.js:74
+msgid "LIQUID BLOCKS"
+msgstr "LIQUID BLOCKS"
+
+#: liquid-blocks.php:727 trunk/liquid-blocks.php:727
+msgid "Enable"
+msgstr "Activar"
+
+#: liquid-blocks.php:690 trunk/liquid-blocks.php:690
+msgid "Recommend"
+msgstr "Recomendar"
+
+#: liquid-blocks.php:173 trunk/liquid-blocks.php:173
+msgid "Landing pages"
+msgstr "Páginas de destino"
+
+#: liquid-blocks.php:171 trunk/liquid-blocks.php:171
+msgid "CTA: Call To Action"
+msgstr "CTA: Llamada a la acción"
